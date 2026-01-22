@@ -1,0 +1,173 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --max: 1200px;
+  --pad-x: 16px;
+  --pad-y: 24px;
+
+  --text: #222;
+  --muted: #666;
+  --bg: #f6f7fb;
+  --surface: #fff;
+
+  --radius: 14px;
+  --shadow: 0 10px rgba(0, 0, 0, 0.12);
+  --border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  max-width: 100%;
+  height: 140px;
+}
+.card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.container {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: var(--pad-y) var(--pad-x);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: var(--border);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  color: var(--muted);
+}
+
+.nav a:hover {
+  color: var(--text);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: var(--border);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, #1e3c72, #6a11cb, #ff5f6d);
+  color: #fff;
+  border: none;
+}
+
+.btn--ghost {
+  background: transparent;
+}
+
+.hero {
+  padding: 10px 0 24px;
+}
+
+.hero__title {
+  font-size: 1.8rem;
+}
+
+.hero__text {
+  margin-top: 8px;
+  color: var(--muted);
+  max-width: 60ch;
+}
+
+.card-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+
+  /*   estrutura interna */
+
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+}
+
+.card__media {
+  height: 120px;
+  background: linear-gradient(135deg, #667eea, #764ba2, #6b8dd6);
+}
+
+.card__content {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.card__title {
+  font-size: 1.5rem;
+}
+
+.card__text {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.card__content .btn {
+  margin-top: auto;
+  margin-bottom: 4px;
+}
+
+.footer {
+  border-top: var(--muted);
+  color: var(--muted);
+}
+
+.footer__inner {
+  color: var(--muted);
+}

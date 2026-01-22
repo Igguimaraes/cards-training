@@ -1,0 +1,43 @@
+## Preview
+
+![Preview do projeto](assets/images/preview.png)
+
+##
+
+Projeto de Treino — CSS Cards
+
+Projeto simples para praticar fundamentos de CSS, com foco em alinhamento, Grid, Flexbox e boas práticas de layout.
+
+Objetivo
+
+Treinar organização inicial de um projeto
+
+Praticar alinhamento de componentes
+
+Criar cards responsivos sem distorção
+
+Fixar botão no final do card
+
+Tecnologias
+
+HTML5
+
+CSS3
+
+Conceitos praticados
+
+Reset CSS
+
+CSS Grid
+
+Flexbox
+
+Responsividade
+
+Boas práticas de layout
+
+Como executar
+
+Clone o repositório
+
+Abra o arquivo index.html no navegador
